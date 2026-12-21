@@ -1,4 +1,5 @@
-    "txt":
+{
+"txt":
     {
         "character_limit": 255,
         "key": "body.title",
