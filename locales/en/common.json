@@ -10,6 +10,7 @@
         "variants_enabled": "true",
         "string_format_paths": "txt: [/txt/content, /footer/content], markdown: /markdown/content, html: /html/content",
         "placeholder_format_custom": ["\\{\\{[^{}]+?\\}\\}", "\\[year\\]"]
+        
     },
     "txt":
     {
