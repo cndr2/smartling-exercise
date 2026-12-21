@@ -1,4 +1,16 @@
 {
+    "smartling": {
+        "translate_paths": [
+            {
+                "path": "/*/content",
+                "key": "/*/key",
+                "character_limit": "/*/character_limit"
+            }
+        ],
+        "variants_enabled": "true",
+        "string_format_paths": "txt: [/txt/content, /footer/content], markdown: /markdown/content, html: /html/content",
+        "placeholder_format_custom": ["\\{\\{[^{}]+?\\}\\}", "\\[year\\]"]
+    },
     "txt":
     {
         "character_limit": 255,
@@ -24,3 +36,4 @@
         "content": "© [year] Smartling, Inc."
     }
 }
+ 
