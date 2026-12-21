@@ -1,0 +1,39 @@
+{
+    "smartling": {
+        "translate_paths": [
+            {
+                "path": "/*/content",
+                "key": "/*/key",
+                "character_limit": "/*/character_limit"
+            }
+        ],
+        "variants_enabled": "true",
+        "string_format_paths": "txt: [/txt/content, /footer/content], markdown: /markdown/content, html: /html/content",
+        "placeholder_format_custom": "\\{\\{.+?\\}\\}|\\[year\\]"
+        
+    },
+    "txt":
+    {
+        "character_limit": 255,
+        "key": "body.title",
+        "content": "Übersetzen für jeden Markt, automatisch"
+    },
+    "markdown":
+    {
+        "character_limit": 5000,
+        "key": "body.headline",
+        "content": "MARKETING\n=========\n\n**Inhalte, die in jeder Sprache konvertieren,**\nHalten jeden Markt brandkonform und botschaftskonform – mit eingebauten Qualitätskontrollen, sodass sowohl lokalisierte Inhalte als auch das Original konvertieren.\n\n"
+    },
+    "html":
+    {
+        "character_limit": 5000,
+        "key": "body.main",
+        "content": "<h3>Wir bieten {{count_integrations}}+ vorgefertigte Integrationen mit:</h3><ul><li><strong>CMSs</strong><span> </span>wie WordPress, Adobe Experience Manager, Contentful, Drupal und Sitecore</li><li><strong>CRMs und Support-Plattformen</strong><span> </span>wie Salesforce und Zendesk</li><li><strong>Marketingtools</strong><span> </span>wie Marketo und HubSpot</li><li><strong>Code-Repositories</strong><span> </span>wie GitHub und Bitbucket</li><li><strong>Cloud-Speicher</strong><span> </span>wie Google Drive und Dropbox</li></ul>"
+    },
+    "footer":
+    {
+        "character_limit": 255,
+        "key": "footer.copyright",
+        "content": "© [year] Smartling, Inc."
+    }
+}
